@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+# Archivos que crean los ejercicios al ejecutarse
+notebooks/saludos_demo.py
+notebooks/utilidades_nivelacion.py
+soluciones/saludos_demo.py
+soluciones/utilidades_nivelacion.py
+.pytest_cache/

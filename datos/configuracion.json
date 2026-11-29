@@ -1,0 +1,13 @@
+{
+  "curso": "Nivelación Python",
+  "nota_aprobacion": 4.0,
+  "escala": [
+    1.0,
+    7.0
+  ],
+  "asignaturas": [
+    "Estadística",
+    "Programación"
+  ],
+  "decimales": 1
+}

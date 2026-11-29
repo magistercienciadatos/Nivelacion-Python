@@ -1,0 +1,5 @@
+# Herramientas para la nivelación en Python (versiones mínimas; funcionan también en Google Colab).
+# En el módulo del Magíster cada proyecto fijará versiones exactas (==).
+jupyterlab>=4.0
+ipykernel>=6.0
+pytest>=8.0
